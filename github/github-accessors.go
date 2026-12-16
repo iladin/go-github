@@ -14166,6 +14166,14 @@ func (c *CreateRepositoryRequest) GetHasWiki() bool {
 	return *c.HasWiki
 }
 
+// GetHashAlgorithm returns the HashAlgorithm field if it's non-nil, zero value otherwise.
+func (c *CreateRepositoryRequest) GetHashAlgorithm() string {
+	if c == nil || c.HashAlgorithm == nil {
+		return ""
+	}
+	return *c.HashAlgorithm
+}
+
 // GetHomepage returns the Homepage field if it's non-nil, zero value otherwise.
 func (c *CreateRepositoryRequest) GetHomepage() string {
 	if c == nil || c.Homepage == nil {
@@ -39044,6 +39052,14 @@ func (r *RepositoryEvent) GetSender() *User {
 		return nil
 	}
 	return r.Sender
+}
+
+// GetHashAlgorithm returns the HashAlgorithm field if it's non-nil, zero value otherwise.
+func (r *RepositoryHashAlgorithm) GetHashAlgorithm() string {
+	if r == nil || r.HashAlgorithm == nil {
+		return ""
+	}
+	return *r.HashAlgorithm
 }
 
 // GetOrg returns the Org field.
