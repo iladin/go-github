@@ -17797,6 +17797,17 @@ func TestCreateRepositoryRequest_GetHasDiscussions(tt *testing.T) {
 	c.GetHasDiscussions()
 }
 
+func TestCreateRepositoryRequest_GetHashAlgorithm(tt *testing.T) {
+	tt.Parallel()
+	var zeroValue string
+	c := &CreateRepositoryRequest{HashAlgorithm: &zeroValue}
+	c.GetHashAlgorithm()
+	c = &CreateRepositoryRequest{}
+	c.GetHashAlgorithm()
+	c = nil
+	c.GetHashAlgorithm()
+}
+
 func TestCreateRepositoryRequest_GetHasIssues(tt *testing.T) {
 	tt.Parallel()
 	var zeroValue bool
@@ -17828,17 +17839,6 @@ func TestCreateRepositoryRequest_GetHasWiki(tt *testing.T) {
 	c.GetHasWiki()
 	c = nil
 	c.GetHasWiki()
-}
-
-func TestCreateRepositoryRequest_GetHashAlgorithm(tt *testing.T) {
-	tt.Parallel()
-	var zeroValue string
-	c := &CreateRepositoryRequest{HashAlgorithm: &zeroValue}
-	c.GetHashAlgorithm()
-	c = &CreateRepositoryRequest{}
-	c.GetHashAlgorithm()
-	c = nil
-	c.GetHashAlgorithm()
 }
 
 func TestCreateRepositoryRequest_GetHomepage(tt *testing.T) {
